@@ -17,6 +17,7 @@
 - [CAPO III · Contenuto e durata del diritto di autore Sezione I Protezione della utilizzazione economica dell'opera](altro/chp_III.md)
 - [Art. 12.](art-012.md)
 - [Art. 12-bis.](art-012-bis.md)
+- [Art. 12-ter.](art-012-ter.md)
 - [Art. 13.](art-013.md)
 - [Art. 14.](art-014.md)
 - [Art. 15.](art-015.md)

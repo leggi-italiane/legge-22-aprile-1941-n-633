@@ -11,3 +11,5 @@ c) vende o noleggia videocassette, musicassette od altro supporto contenente fon
 2. La pena non e' inferiore nel minimo a sei mesi e la multa a lire un milione se il fatto e' di rilevante gravita'.
 
 3. La condanna per i reati previsti ai commi 1 e 2 comporta la pubblicazione della sentenza in uno o piu' quotidiani ed in uno o piu' periodici specializzati.
+
+3-bis. Gli importi derivanti dall'applicazione delle sanzioni pecuniarie previste dai commi 1 e 2 sono versati all'Ente nazionale di previdenza e assistenza per i pittori e scultori, musicisti, scrittori e autori drammatici.

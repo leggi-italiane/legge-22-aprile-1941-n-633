@@ -225,8 +225,6 @@
 - [Art. 173.](art-173.md)
 - [Art. 174.](art-174.md)
 - [TITOLO IV · DIRITTO DEMANIALE](altro/chp_XXXIII.md)
-- [Art. 175.](art-175.md)
-- [Art. 176.](art-176.md)
 - [TITOLO V · ENTI DI DIRITTO PUBBLICO PER LA PROTEZIONE E L'ESERCIZIO DEI DIRITTI DI AUTORE](altro/chp_XXXIV.md)
 - [Art. 180.](art-180.md)
 - [Art. 180-bis.](art-180-bis.md)

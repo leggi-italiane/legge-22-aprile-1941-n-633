@@ -1,6 +1,6 @@
 ## Art. 110-bis.
 
-1. L'autorizzazione alla ritrasmissione via cavo delle missioni di radiodiffusione e' concessa mediante contratto tra i titolari dei diritti d'autore, i detentori di diritti connessi ed i cablodistributori.
+1. L'autorizzazione alla ritrasmissione via cavo delle emissioni di radiodiffusione
 
 2. In caso di mancata autorizzazione per la ritrasmissione via cavo di un'emissione di radiodiffusione, le parti interessate possono far ricorso ad un terzo, scelto di comune accordo, per la formulazione di una proposta di contratto. In caso di mancato accordo la scelta viene effettuata dal presidente del tribunale ove ha la residenza o la sede una delle parti interessate.
 

@@ -1,1 +1,1 @@
-## CAPO III · Difese e sanzioni giudiziarie Sezione I Difese e sanzioni civili § 1. - Norme relative ai diritti di utilizzazione economica
+## Sezione VI · Diritti dell'autore sull'aumento di valore delle opere delle arti figurative

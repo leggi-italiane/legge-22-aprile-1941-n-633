@@ -1,15 +1,35 @@
 ## Art. 171-ter.
 
-1. E' punito con la reclusione da tre mesi a tre anni e con la multa da lire cinquecentomila a lire sei milioni chiunque:
+1. E' punito, se il fatto e' commesso per uso non personale, con la reclusione da sei mesi a tre anni e con la multa da cinque a trenta milioni di lire chiunque a fini di lucro:
 
-a) abusivamente duplica o riproduce a fini di lucro, con qualsiasi procedimento, opere destinate al circuito cinematografico o televisivo, dischi, nastri o supporti analoghi ovvero ogni altro supporto contenente fonogrammi o videogrammi di opere cinematografiche o audiovisive o sequenze di immagini in movimento;
+a) abusivamente duplica, riproduce, trasmette o diffonde in pubblico con qualsiasi procedimento, in tutto o in parte, un'opera dell'ingegno destinata al circuito televisivo, cinematografico, della vendita o del noleggio, dischi, nastri o supporti analoghi ovvero ogni altro supporto contenente fonogrammi o videogrammi di opere musicali, cinematografiche o audiovisive assimilate o sequenze di immagini in movimento;
 
-b) pur non avendo concorso alla duplicazione o riproduzione, pone in commercio, concede in noleggio o comunque in uso a qualunque titolo a fine di lucro, detiene per gli usi anzidetti, introduce a fini di lucro nel territorio dello Stato, proietta in pubblico o trasmette per il mezzo della televisione le duplicazioni o riproduzioni abusive di cui alla lettera a);
+b) abusivamente riproduce, trasmette o diffonde in pubblico, con qualsiasi procedimento, opere o parti di opere letterarie, drammatiche, scientifiche o didattiche, musicali o drammatico-musicali, ovvero multimediali, anche se inserite in opere collettive o composite o banche dati;
 
-c) vende o noleggia videocassette, musicassette od altro supporto contenente fonogrammi o videogrammi di opere cinematografiche o audiovisive o sequenze di immagini in movimento, non contrassegnati dalla Societa' italiana degli autori ed editori (S.I.A.E.) ai sensi della presente legge e del regolamento di esecuzione.
+c) pur non avendo concorso alla duplicazione o riproduzione, introduce nel territorio dello Stato, detiene per la vendita o la distribuzione, distribuisce, pone in commercio, concede in noleggio o comunque cede a qualsiasi titolo, proietta in pubblico, trasmette a mezzo della televisione con qualsiasi procedimento, trasmette a mezzo della radio, fa ascoltare in pubblico le duplicazioni o riproduzioni abusive di cui alle lettere a) e b);
 
-2. La pena non e' inferiore nel minimo a sei mesi e la multa a lire un milione se il fatto e' di rilevante gravita'.
+d) detiene per la vendita o la distribuzione, pone in commercio, vende, noleggia, cede a qualsiasi titolo, proietta in pubblico, trasmette a mezzo della radio o della televisione con qualsiasi procedimento, videocassette, musicassette, qualsiasi supporto contenente fonogrammi o videogrammi di opere musicali, cinematografiche o audiovisive o sequenze di immagini in movimento, od altro supporto per il quale e' prescritta, ai sensi della presente legge, l'apposizione di contrassegno da parte della Societa' italiana degli autori ed editori (SIAE), privi del contrassegno medesimo o dotati di contrassegno contraffatto o alterato ovvero produce, utilizza, importa, detiene per la vendita, pone in commercio, vende, noleggia o cede a qualsiasi titolo sistemi atti ad eludere, a decodificare o a rimuovere le misure di protezione del diritto d'autore o dei diritti connessi;
 
-3. La condanna per i reati previsti ai commi 1 e 2 comporta la pubblicazione della sentenza in uno o piu' quotidiani ed in uno o piu' periodici specializzati.
+e) in assenza di accordo con il legittimo distributore, ritrasmette o diffonde con qualsiasi mezzo un servizio criptato ricevuto per mezzo di apparati o parti di apparati atti alla decodificazione di trasmissioni ad accesso condizionato;
 
-3-bis. Gli importi derivanti dall'applicazione delle sanzioni pecuniarie previste dai commi 1 e 2 sono versati all'Ente nazionale di previdenza e assistenza per i pittori e scultori, musicisti, scrittori e autori drammatici.
+f) introduce nel territorio dello Stato, detiene per la vendita o la distribuzione, distribuisce, vende, concede in noleggio, cede a qualsiasi titolo, promuove commercialmente, installa dispositivi o elementi di decodificazione speciale che consentono l'accesso ad un servizio criptato senza il pagamento del canone dovuto.
+
+2. E' punito con la reclusione da uno a quattro anni e con la multa da cinque a trenta milioni di lire chiunque:
+
+a) riproduce, duplica, trasmette o diffonde abusivamente, vende o pone altrimenti in commercio, cede a qualsiasi titolo o importa abusivamente oltre cinquanta copie o esemplari di opere tutelate dal diritto d'autore e da diritti connessi;
+
+b) esercitando in forma imprenditoriale attivita' di riproduzione, distribuzione, vendita o commercializzazione, importazione di opere tutelate dal diritto d'autore e da diritti connessi, si rende colpevole dei fatti previsti dal comma l;
+
+c) promuove o organizza le attivita' illecite di cui al comma 1.
+
+3. La pena e' diminuita se il fatto e' di particolare tenuita'.
+
+4. La condanna per uno dei reati previsti nel comma 1 comporta:
+
+a) l'applicazione delle pene accessorie di cui agli articoli 30 e 32-bis del codice penale;
+
+b) la pubblicazione della sentenza in uno o piu' quotidiani, di cui almeno uno a diffusione nazionale, e in uno o piu' periodici specializzati;
+
+c) la sospensione per un periodo di un anno della concessione o autorizzazione di diffusione radiotelevisiva per l'esercizio dell'attivita' produttiva o commerciale.
+
+5. Gli importi derivanti dall'applicazione delle sanzioni pecuniarie previste dai precedenti commi sono versati all'Ente nazionale di previdenza ed assistenza per i pittori e scultori, musicisti, scrittori ed autori drammatici

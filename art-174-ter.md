@@ -1,0 +1,9 @@
+## Art. 174-ter.
+
+1. Quando esercita l'azione penale per taluno dei reati non colposi previsti nella presente sezione commessi nell'ambito di un esercizio commerciale o di un'attivita' soggetta ad autorizzazione, il pubblico ministero ne da' comunicazione al questore, indicando gli elementi utili per l'adozione del provvedimento di cui al comma 2.
+
+2. Valutati gli elementi indicati nella comunicazione di cui al comma 1, il questore, sentiti gli interessati, puo' disporre, con provvedimento motivato, la sospensione dell'esercizio o dell'attivita' per un periodo non inferiore a quindici giorni e non superiore a tre mesi, senza pregiudizio del sequestro penale eventualmente adottato.
+
+3. In caso di condanna per taluno dei reati di cui al comma 1, e' sempre disposta, a titolo di sanzione amministrativa accessoria, la cessazione temporanea dell'esercizio o dell'attivita' per un periodo da tre mesi ad un anno, computata la durata della sospensione disposta a norma del comma 2. Si applica l'articolo 24 della legge 24 novembre 1981, n. 689. In caso di recidiva specifica e' disposta la revoca della licenza di esercizio o dell'autorizzazione allo svolgimento dell'attivita'.
+
+4. Le disposizioni di cui al presente articolo si applicano anche nei confronti degli stabilimenti di sviluppo e stampa, di sincronizzazione o di postproduzione nonche' di masterizzazione, tipografia e che comunque esercitino attivita' di produzione industriale connesse alla realizzazione dei supporti contraffatti e nei confronti dei centri di emissione o ricezione di programmi televisivi. Le agevolazioni di cui all'articolo 45 della legge 4 novembre 1965, n. 1213, e successive modificazioni, sono sospese in caso di esercizio dell'azione penale; se vi e' condanna, sono revocate e non possono essere nuovamente concesse per almeno un biennio

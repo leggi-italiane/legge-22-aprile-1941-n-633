@@ -1,0 +1,15 @@
+## Art. 182-bis.
+
+1. All'Autorita' per le garanzie nelle comunicazioni ed alla Societa' italiana degli autori ed editori (SIAE) e' attribuita, nell'ambito delle rispettive competenze previste dalla legge, al fine di prevenire ed accertare le violazioni della presente legge, la vigilanza:
+
+a) sull'attivita' di riproduzione e duplicazione con qualsiasi procedimento, su supporto audiovisivo, fonografico e qualsiasi altro supporto nonche' su impianti di utilizzazione in pubblico, via etere e via cavo, nonche' sull'attivita' di diffusione radiotelevisiva con qualsiasi mezzo effettuata;
+
+b) sulla proiezione in sale cinematografiche di opere e registrazioni tutelate dalla normativa sul diritto d'autore e sui diritti connessi al suo esercizio;
+
+c) sulla distribuzione, la vendita, il noleggio, l'emissione e l'utilizzazione in qualsiasi forma dei supporti di cui alla lettera a);
+
+d) sui centri di riproduzione pubblici o privati, i quali utilizzano nel proprio ambito o mettono a disposizione di terzi, anche gratuitamente, apparecchi per fotocopia, xerocopia, o analogo sistema di riproduzione.
+
+2. La SIAE, nei limiti dei propri compiti istituzionali, si coordina, a norma del comma 1, con l'Autorita' per le garanzie nelle comunicazioni.
+
+3. Per lo svolgimento dei compiti indicati nel comma 1, l'Autorita' per le garanzie nelle comunicazioni puo' conferire funzioni ispettive a propri funzionari ed agire in coordinamento con gli ispettori della SIAE. Gli ispettori possono accedere ai locali dove vengono svolte le attivita' di riproduzione, duplicazione, vendita, emissione via etere e via cavo o proiezione cinematografica nonche' le attivita' ad esse connesse. Possono richiedere l'esibizione della documentazione relativa all'attivita' svolta, agli strumenti e al materiale in lavorazione, in distribuzione, in fase di utilizzazione attraverso l'emissione o la ricezione via etere e via cavo o la proiezione cinematografica. Nel caso in cui i suddetti locali non siano luoghi aperti al pubblico, stabilimenti industriali o esercizi commerciali o emittenti radiotelevisive, l'accesso degli ispettori deve essere autorizzato dall'autorita' giudiziaria.

@@ -38,6 +38,7 @@
 - [Art. 30.](art-030.md)
 - [Art. 31.](art-031.md)
 - [Art. 32.](art-032.md)
+- [Art. 32-bis.](art-032-bis.md)
 - [VI](altro/chp_VI.md)
 - [Art. 33.](art-033.md)
 - [Art. 34.](art-034.md)

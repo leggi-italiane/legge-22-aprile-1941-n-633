@@ -1,1 +1,1 @@
-## § 2. - Norme particolari ai giudizi concernenti l'esercizio del · diritto morale
+## Sezione VI · Diritti dell'autore sull'aumento di valore delle opere delle arti figurative

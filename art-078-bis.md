@@ -8,4 +8,4 @@ b) di autorizzare la distribuzione con qualsiasi mezzo, compresa la vendita, del
 
 c) di autorizzare il noleggio e il prestito dell'originale e delle copie delle sue realizzazioni; la vendita o la distribuzione, sotto qualsiasi forma, non esauriscono il diritto di noleggio e di prestito.
 
-2. I diritti di cui al comma 1 si esauriscono soltanto trascorsi venti anni dalla fine dell'anno solare in cui e' stata effettuata la fissazione.
+2. I diritti di cui al comma 1 si esauriscono trascorsi cinquanta anni dalla fissazione. Se l'opera cinematografica o audiovisiva o sequenza di immagini in movimento e' pubblicata o comunicata al pubblico durante tale termine, i diritti si esauriscono trascorsi cinquanta anni dalla prima pubblicazione o, se anteriore, dalla prima comunicazione al pubblico dell'opera cinematografica o audiovisiva o sequenza di immagini in movimento.

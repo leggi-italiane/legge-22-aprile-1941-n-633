@@ -8,6 +8,6 @@
 
 4. I suddetti diritti e poteri non si esauriscono con la vendita o con la distribuzione in qualsiasi forma degli originali, di copie o di supporti delle opere.
 
-5. L'autore, anche in caso di cessione del diritto di noleggio ad un produttore di fonogrammi o di opere cinematografiche o audiovisive o sequenze di immagini in movimento, conserva il diritto di ottenere un'equa remunerazione per il noleggio da questi a sua volta concluso con terzi. Ogni patto contrario e' nullo.
+5. L'autore, anche in caso di cessione del diritto di noleggio ad un produttore di fonogrammi o di opere cinematografiche o audiovisive o sequenze di immagini in movimento, conserva il diritto di ottenere un'equa remunerazione per il noleggio da questi a sua volta concluso con terzi. Ogni patto contrario e' nullo.In difetto di accordo da concludersi tra le categorie interessate quali individuate dall'articolo 16, primo comma, del regolamento, detto compenso e' stabilito con la procedura di cui all'articolo 4 del decreto legislativo luogotenenziale 20 luglio 1945, n. 440.
 
 6. I commi da 1 a 4 non si applicano in relazione a progetti o disegni di edifici e ad opere di arte applicata.

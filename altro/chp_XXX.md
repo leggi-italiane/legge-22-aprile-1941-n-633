@@ -1,1 +1,1 @@
-## Sezione II · Difese e sanzioni penali
+## § 2. - Norme particolari ai giudizi concernenti l'esercizio del · diritto morale

@@ -1,1 +1,1 @@
-## CAPO IV · Diritti relativi a bozzetti di scene teatrali
+## CAPO III · Diritti degli attori, degli interpreti e degli artisti esecutori

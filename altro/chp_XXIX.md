@@ -1,1 +1,1 @@
-## CAPO II · Trasmissione dei diritti di utilizzazione Sezione I Norme generali
+## CAPO II · Diritti e obblighi dell'utente

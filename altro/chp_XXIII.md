@@ -1,1 +1,1 @@
-## Sezione II · Diritti relativi al ritratto
+## CAPO V · Diritti relativi alle fotografie

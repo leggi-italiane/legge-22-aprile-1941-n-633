@@ -1,1 +1,1 @@
-## CAPO VI · Diritti relativi alla corrispondenza epistolare ed al ritratto Sezione I Diritti relativi alla corrispondenza epistolare
+## CAPO IV · Diritti relativi a bozzetti di scene teatrali

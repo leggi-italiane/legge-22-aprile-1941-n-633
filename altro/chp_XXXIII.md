@@ -1,1 +1,1 @@
-## Sezione V · Ritiro dell'opera dal commercio
+## Sezione II · Trasmissione a causa di morte

@@ -1,1 +1,1 @@
-## CAPO III-TER · Diritti relativi ad edizioni critiche e scientifiche di opere di pubblico dominio
+## CAPO III · Diritti degli artisti interpreti e degli artisti esecutori

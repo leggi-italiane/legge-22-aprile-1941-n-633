@@ -1,1 +1,1 @@
-## CAPO III-TER · Diritti relativi ad edizioni critiche e scientifiche di opere di pubblico dominio
+## CAPO III-BIS · Diritti relativi ad opere pubblicate o comunicate al pubblico per la prima volta successivamente alla estinzione dei diritti patrimoniali d'autore

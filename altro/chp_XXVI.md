@@ -1,1 +1,1 @@
-## CAPO II · Trasmissione dei diritti di utilizzazione Sezione I Norme generali
+## TITOLO II-BIS · DISPOSIZIONI SUI DIRITTI DEL COSTITUTORE DI UNA BANCA DI DATI DIRITTI E OBBLIGHI DELL'UTENTE CAPO I Diritti del costitutore di una banca di dati

@@ -1,1 +1,1 @@
-## CAPO V · Diritti relativi alle fotografie
+## CAPO IV · Diritti relativi a bozzetti di scene teatrali

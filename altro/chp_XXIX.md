@@ -1,1 +1,1 @@
-## Sezione IV · Contratti di rappresentazione e di esecuzione
+## CAPO II · Trasmissione dei diritti di utilizzazione Sezione I Norme generali

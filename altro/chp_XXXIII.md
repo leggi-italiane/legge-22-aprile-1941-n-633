@@ -1,1 +1,1 @@
-## § 2. - Norme particolari ai giudizi concernenti l'esercizio del · diritto morale
+## Sezione V · Ritiro dell'opera dal commercio

@@ -20,6 +20,7 @@
 - [Art. 13.](art-013.md)
 - [Art. 14.](art-014.md)
 - [Art. 15.](art-015.md)
+- [Art. 15-bis.](art-015-bis.md)
 - [Art. 16.](art-016.md)
 - [Art. 16-bis.](art-016-bis.md)
 - [Art. 17.](art-017.md)

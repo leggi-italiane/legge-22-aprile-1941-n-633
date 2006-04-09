@@ -10,7 +10,11 @@ c) sulla distribuzione, la vendita, il noleggio, l'emissione e l'utilizzazione i
 
 d) sui centri di riproduzione pubblici o privati, i quali utilizzano nel proprio ambito o mettono a disposizione di terzi, anche gratuitamente, apparecchi per fotocopia, xerocopia, o analogo sistema di riproduzione.
 
-d-bis) sull'attivita' di fabbricazione, importazione e distribuzione degli apparecchi e dei supporti di cui all'art. 71-septies.
+d-bis) sull'attivita' di fabbricazione, importazione e distribuzione degli apparecchi e dei supporti di cui all'art.
+
+71-septies. d-ter)
+
+sulle case d'asta, le gallerie e in genere qualsiasi soggetto che eserciti professionalmente il commercio di opere d'arte o di manoscritti.
 
 2. La SIAE, nei limiti dei propri compiti istituzionali, si coordina, a norma del comma 1, con l'Autorita' per le garanzie nelle comunicazioni.
 

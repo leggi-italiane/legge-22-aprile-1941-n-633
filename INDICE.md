@@ -214,7 +214,7 @@
 - [Sezione V · Ritiro dell'opera dal commercio](altro/chp_XXXVI.md)
 - [Art. 142.](art-142.md)
 - [Art. 143.](art-143.md)
-- [Sezione VI · Diritti dell'autore sull'aumento di valore delle opere delle arti figurative](altro/chp_XXXVII.md)
+- [Sezione VI · Diritti dell'autore sulle vendite successive di opere d'arte e di manoscritti](altro/chp_XXXVII.md)
 - [Art. 144.](art-144.md)
 - [Art. 145.](art-145.md)
 - [Art. 146.](art-146.md)

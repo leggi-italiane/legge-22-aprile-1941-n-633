@@ -1,1 +1,1 @@
-## Sezione VI · Diritti dell'autore sulle vendite successive di opere d'arte e di manoscritti
+## Sezione V · Ritiro dell'opera dal commercio

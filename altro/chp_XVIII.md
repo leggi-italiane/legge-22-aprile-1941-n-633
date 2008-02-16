@@ -1,1 +1,1 @@
-## CAPO II · Diritti relativi all'emissione radiofonica e televisiva
+## CAPO I-TER · Diritti audiovisivi sportivi

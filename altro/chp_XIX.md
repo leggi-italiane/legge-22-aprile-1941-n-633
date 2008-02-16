@@ -1,1 +1,1 @@
-## CAPO III · Diritti degli artisti interpreti e degli artisti esecutori
+## CAPO II · Diritti relativi all'emissione radiofonica e televisiva

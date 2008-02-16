@@ -1,1 +1,1 @@
-## Sezione II · Diritti relativi al ritratto
+## CAPO VI · Diritti relativi alla corrispondenza epistolare ed al ritratto Sezione I Diritti relativi alla corrispondenza epistolare

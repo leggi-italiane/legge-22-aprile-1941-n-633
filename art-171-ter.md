@@ -34,8 +34,6 @@ c) promuove o organizza le attivita' illecite di cui al comma 1.
 
 a) l'applicazione delle pene accessorie di cui agli articoli 30 e 32-bis del codice penale;
 
-b) la pubblicazione della sentenza in uno o piu' quotidiani, di cui almeno uno a diffusione nazionale, e in uno o piu' periodici specializzati;
-
 c) la sospensione per un periodo di un anno della concessione o autorizzazione di diffusione radiotelevisiva per l'esercizio dell'attivita' produttiva o commerciale.
 
 5. Gli importi derivanti dall'applicazione delle sanzioni pecuniarie previste dai precedenti commi sono versati all'Ente nazionale di previdenza ed assistenza per i pittori e scultori, musicisti, scrittori ed autori drammatici.

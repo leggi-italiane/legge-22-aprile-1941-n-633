@@ -131,6 +131,8 @@
 - [Art. 82.](art-082.md)
 - [Art. 83.](art-083.md)
 - [Art. 84.](art-084.md)
+- [Art. 84-bis.](art-084-bis.md)
+- [Art. 84-ter.](art-084-ter.md)
 - [Art. 85.](art-085.md)
 - [Art. 85-bis.](art-085-bis.md)
 - [XXI](altro/chp_XXI.md)

@@ -1,6 +1,6 @@
 ## Art. 171-quater.
 
-1. Salvo che il fatto costituisca piu' grave reato, e' punito con l'arresto sino ad un anno o con l'ammenda da lire un milione a lire dieci milioni chiunque, abusivamente ed a fini di lucro:
+1. Salvo che il fatto costituisca reato, e' soggetto alla sanzione amministrativa pecuniaria da euro 5.000 a euro 30.000 chiunque, abusivamente ed a fini di lucro:
 
 a) concede in noleggio o comunque concede in uso a qualunque titolo, originali, copie o supporti lecitamente ottenuti di opere tutelate dal diritto di autore;
 

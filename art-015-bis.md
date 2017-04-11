@@ -11,3 +11,9 @@ b) le modalita' per l'identificazione della sede dei soggetti e per l'accertamen
 c) che la condizione di socio sia conseguita in forma documentabile e con largo anticipo rispetto alla data della manifestazione di spettacolo;
 
 d) la verifica che la manifestazione di spettacolo avvenga esclusivamente a titolo gratuito da parte degli artisti, interpreti o esecutori, ed a soli fini di solidarieta' nell'esplicazione di finalita' di volontariato.
+
+2-bis. Agli organizzatori di spettacoli dal vivo allestiti in luoghi con capienza massima di cento partecipanti, ovvero con rappresentazione di opere di giovani esordienti al di sotto dei trentacinque anni, titolari dell'intera quota dei relativi diritti d'autore, sono riconosciute forme di esenzione o di riduzione dalla corresponsione dei diritti d'autore.
+
+2-ter. Con decreto del Ministro dei beni e delle attivita' culturali e del turismo, da emanare entro novanta giorni dalla data di entrata in vigore del presente decreto, sono definiti i criteri e le modalita' delle forme di esenzione o di riduzione di cui al comma 2-bis, prevedendo adeguati meccanismi di controllo, anche attraverso forme di responsabilizzazione degli organizzatori, che assicurino il rispetto delle condizioni che legittimano la riduzione o l'esenzione.
+
+Con il decreto di cui al presente comma possono altresi' essere individuati ulteriori eventi o ricorrenze particolari che permettano l'applicazione di forme di esenzione o di riduzione dalla corresponsione dei diritti d'autore. Il decreto di cui al presente comma prevede misure atte a garantire che, nelle fattispecie previste, la Societa' italiana degli autori ed editori, in coerenza con le risultanze di bilancio, remuneri in forma compensativa i titolari dei diritti d'autore. Il decreto di cui al presente comma puo' essere sottoposto a revisione triennale.

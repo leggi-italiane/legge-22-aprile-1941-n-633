@@ -1,0 +1,5 @@
+## Art. 110-quinquies.
+
+1. Fatto salvo quanto stabilito in materia dagli accordi collettivi, gli autori e gli artisti interpreti o esecutori, direttamente o tramite gli organismi di gestione collettiva o entita' di gestione indipendenti di cui al decreto legislativo 15 marzo 2017 n. 35, hanno diritto a una remunerazione ulteriore, adeguata ed equa, dalla parte con cui hanno stipulato un contratto per lo sfruttamento dei diritti o dai suoi aventi causa, se la remunerazione concordata si rivela sproporzionatamente bassa rispetto ai proventi originati nel tempo dallo sfruttamento delle loro opere o prestazioni artistiche, considerate tutte le possibili tipologie di proventi derivanti dallo sfruttamento dell'opera o prestazione artistica, a qualsiasi titolo e in qualsiasi forma, ivi inclusa la messa a disposizione dei fonogrammi online.
+
+2. Le disposizioni di cui al comma 1 non si applicano ai contratti conclusi dagli organismi di gestione collettiva e dalle entita' di gestione indipendenti di cui all'articolo 2, commi 1 e 2, del decreto legislativo 15 marzo 2017, n. 35.

@@ -22,7 +22,7 @@
 
 11. Sono considerate orfane le opere e i fonogrammi gia' considerati opere orfane, ai sensi della direttiva 2012/28/UE, in un altro Stato membro dell'Unione europea.
 
-12. Non possono essere considerate orfane le opere in commercio.
+12. COMMA ABROGATO DAL D.LGS. 8 NOVEMBRE 2021, N. 177.
 
 13. Restano impregiudicate le disposizioni in materia di opere anonime o pseudonime.
 
@@ -36,4 +36,4 @@ b) l'utilizzo che le organizzazioni fanno delle opere orfane conformemente alla 
 
 c) qualsiasi modifica dello status di opera orfana delle opere e dei fonogrammi utilizzati dalle organizzazioni;
 
-d) le pertinenti informazioni di contatto dell'organizzazione interessata
+d) le pertinenti informazioni di contatto dell'organizzazione interessata.

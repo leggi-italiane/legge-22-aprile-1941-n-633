@@ -1,1 +1,1 @@
-## Sezione V · Ritiro dell'opera dal commercio
+## Sezione III · Contratto di edizione

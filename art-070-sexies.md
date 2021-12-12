@@ -1,0 +1,3 @@
+## Art. 70-sexies.
+
+1. Quando sono applicate le misure tecnologiche di cui all'articolo 102-quater, anche in base ad accordi o a provvedimenti dell'autorita' amministrativa o giudiziaria, i soggetti di cui agli articoli 70-bis, comma 1, e 70-ter, commi 3 e 4, che hanno acquisito il possesso legittimo di esemplari dell'opera o del materiale protetto, oppure vi hanno avuto accesso legittimo, hanno diritto di estrarne una copia alle condizioni, con i limiti e per le finalita' previste dai suddetti articoli, purche' tale estrazione di copia non sia in contrasto con lo sfruttamento normale dell'opera o degli altri materiali, e a condizione che non arrechi un ingiustificato pregiudizio ai titolari dei diritti.

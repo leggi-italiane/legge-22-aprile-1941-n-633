@@ -10,4 +10,4 @@ b) comunicazione al pubblico via satellite: l'atto di inserire sotto il controll
 
 2) se i segnali ascendenti sono trasmessi da una stazione non situata in uno Stato membro dell'Unione europea, ma la comunicazione al pubblico via satellite avviene su incarico di un organismo di radiodiffusione situato in Italia, la comunicazione al pubblico si considera avvenuta nel territorio nazionale purche' l'organismo di radiodiffusione vi abbia la sua sede principale. I diritti stabiliti dalla presente legge, relativi alla radiodiffusione via satellite, sono esercitati nei confronti del soggetto che gestisce l'organismo di radiodiffusione;
 
-c) ritrasmissione via cavo: la ritrasmissione simultanea, invariata ed integrale, per il tramite di un sistema di ridistribuzione via cavo o su frequenze molto elevate, destinata al pubblico, di un'emissione primaria radiofonica o televisiva comunque diffusa, proveniente da un altro Stato membro dell'Unione europea e destinata alla ricezione del pubblico.
+c) LETTERA ABROGATA DAL D.LGS. 8 NOVEMBRE 2021, N. 181.

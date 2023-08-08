@@ -18,6 +18,8 @@ f-bis) fabbrica, importa, distribuisce, vende, noleggia, cede a qualsiasi titolo
 
 h) abusivamente rimuove o altera le informazioni elettroniche di cui all'articolo 102-quinquies, ovvero distribuisce, importa a fini di distribuzione, diffonde per radio o per televisione, comunica o mette a disposizione del pubblico opere o altri materiali protetti dai quali siano state rimosse o alterate le informazioni elettroniche stesse.
 
+h-bis) abusivamente, anche con le modalita' indicate al comma 1 dell'articolo 85-bis del testo unico delle leggi di pubblica sicurezza, di cui al regio decreto 18 giugno 1931, n. 773, esegue la fissazione su supporto digitale, audio, video o audiovideo, in tutto o in parte, di un'opera cinematografica, audiovisiva o editoriale ovvero effettua la riproduzione, l'esecuzione o la comunicazione al pubblico della fissazione abusivamente eseguita.
+
 2. E' punito con la reclusione da uno a quattro anni e con la multa da cinque a trenta milioni di lire chiunque:
 
 a) riproduce, duplica, trasmette o diffonde abusivamente, vende o pone altrimenti in commercio, cede a qualsiasi titolo o importa abusivamente oltre cinquanta copie o esemplari di opere tutelate dal diritto d'autore e da diritti connessi;
@@ -33,6 +35,8 @@ c) promuove o organizza le attivita' illecite di cui al comma 1.
 4. La condanna per uno dei reati previsti nel comma 1 comporta:
 
 a) l'applicazione delle pene accessorie di cui agli articoli 30 e 32-bis del codice penale;
+
+b) la pubblicazione della sentenza ai sensi dell'articolo 36 del codice penale;
 
 c) la sospensione per un periodo di un anno della concessione o autorizzazione di diffusione radiotelevisiva per l'esercizio dell'attivita' produttiva o commerciale.
 

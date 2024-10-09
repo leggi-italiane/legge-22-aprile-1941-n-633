@@ -309,6 +309,7 @@
 - [Art. 174-ter.](art-174-ter.md)
 - [Art. 174-quater.](art-174-quater.md)
 - [Art. 174-quinquies.](art-174-quinquies.md)
+- [Art. 174-sexies.](art-174-sexies.md)
 - [TITOLO IV · DIRITTO DEMANIALE](altro/chp_XLV.md)
 - [TITOLO V · ENTI DI DIRITTO PUBBLICO PER LA PROTEZIONE E L'ESERCIZIO DEI DIRITTI DI AUTORE](altro/chp_XLVI.md)
 - [Art. 180.](art-180.md)

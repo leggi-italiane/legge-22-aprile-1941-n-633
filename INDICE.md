@@ -114,6 +114,7 @@
 - [Art. 70-quater.](art-070-quater.md)
 - [Art. 70-quinquies.](art-070-quinquies.md)
 - [Art. 70-sexies.](art-070-sexies.md)
+- [Art. 70-septies.](art-070-septies.md)
 - [Art. 71.](art-071.md)
 - [Art. 71-bis.](art-071-bis.md)
 - [Art. 71-ter.](art-071-ter.md)

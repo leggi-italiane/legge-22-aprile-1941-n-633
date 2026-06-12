@@ -6,4 +6,4 @@
 
 3. Se il giudizio di merito non e' iniziato nel termine perentorio di cui al comma 1 ovvero se successivamente al suo inizio si estingue, il provvedimento cautelare perde la sua efficacia.
 
-4. Le disposizioni di cui al comma 3 non si applicano ai provvedimenti di urgenza emessi ai sensi dell'articolo 700 del codice di procedura civile ed agli altri provvedimenti cautelari idonei ad anticipare gli effetti della sentenza di merito. In tali casi ciascuna parte puo' iniziare il giudizio di merito.
+4. Per i provvedimenti di urgenza emessi ai sensi dell'articolo 700 del codice di procedura civile e per gli altri provvedimenti cautelari idonei ad anticipare gli effetti della sentenza di merito, fatta salva la facolta' delle parti di iniziare il giudizio di merito, quando detto giudizio non e' iniziato nel termine perentorio di cui al comma 1, oppure se successivamente al suo inizio si estingue, i provvedimenti sono dichiarati inefficaci se, entro il termine perentorio di trenta giorni decorrenti dalla scadenza del termine previsto dallo stesso comma 1 o dall'estinzione del giudizio di merito, la parte destinataria presenta istanza per la declaratoria di inefficacia.
